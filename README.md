@@ -1,6 +1,10 @@
 # AU3T7-Client
 # AU3T7 | Minecraft Client
 
+**For Questions and Help please refer to the contributors Discord communication**
+
+**[ austtv2 ]**
+
 **A custom-developed Minecraft client focused on customisation, utility, performance and user experience.**
 
 ## What is AU3T7?
