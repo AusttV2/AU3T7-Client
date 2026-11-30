@@ -1,9 +1,13 @@
 # AU3T7-Client
 # AU3T7 | Minecraft Client
 
-**For Questions and Help please refer to the contributors Discord communication**
+All Updated versions are Strictly Protected by COPYRIGHT. UNAUTHORISED COPYING, MODIFICATION, REPRODUCTION, REDISTRIBUTION OR COMMERCIAL EXPLOITATION OF THIS SOFTWARE IS STRICTLY PROHIBITED.
 
-**[ austtv2 ]**
+Please use this mod with care and do not Edit/Alter the code for your own, Legal Action will otherwise be taken. 
+
+**For Questions, Help or Bug Reports please refer to the contributors Discord communication**
+
+Discord - austtv2
 
 **A custom-developed Minecraft client focused on customisation, utility, performance and user experience.**
 
