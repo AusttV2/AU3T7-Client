@@ -1,40 +1,121 @@
-# AU3T7 – SOFTWARE USAGE LICENCE
+# AU3T7 – PROPRIETARY SOFTWARE & SOURCE-AVAILABLE LICENCE
 
 **Copyright © 2026 AU3T7. All Rights Reserved.**
 
-## 1. Ownership
-AU3T7, including its source code, interface, designs, branding and associated assets, remains the intellectual property of its original copyright holder.
+**LICENCE TYPE:** Custom Source-Available Licence  
+**PROJECT:** AU3T7 Minecraft Client  
+**COPYRIGHT HOLDER:** AU3T7 Project Owner
 
-## 2. Permitted Use
-Users are expressly permitted to:
+---
 
-- Download AU3T7 free of charge.
-- Install and use AU3T7 for personal purposes.
-- Use AU3T7 in Minecraft gameplay.
+## 1. COPYRIGHT OWNERSHIP
+
+AU3T7 is an independently developed software project. All original intellectual property associated with the project remains the exclusive property of its respective copyright holder.
+
+This includes, but is not limited to:
+
+- Original source code and programming.
+- Software architecture and internal systems.
+- Graphical user interface (GUI) and ClickGUI.
+- HUD designs, layouts and visual elements.
+- Original graphics, icons and associated assets.
+- Project branding, name and identity.
+- Documentation and original written materials.
+
+No ownership rights are transferred through downloading, accessing or using this software.
+
+## 2. PERMITTED USE
+
+The copyright holder grants users a limited, non-exclusive, non-transferable and revocable permission to:
+
+- Download the official AU3T7 software.
+- Install and run the original, unmodified client.
+- Use AU3T7 for personal Minecraft gameplay.
 - View the publicly available source code.
-- Share links to the official AU3T7 GitHub repository.
-- Showcase AU3T7 in videos, screenshots and other content, provided appropriate credit is given.
+- Share links to the official AU3T7 repository.
+- Create videos, screenshots and demonstrations featuring AU3T7, with appropriate credit.
 
-## 3. Restrictions
-Without prior written permission, users may not:
+AU3T7 is provided free of charge for permitted personal use.
 
-- Modify, alter or rewrite the original source code.
-- Publish modified versions or forks of AU3T7.
-- Redistribute copies of the software.
-- Claim AU3T7 as their own creation.
-- Sell or commercially redistribute AU3T7.
-- Reuse AU3T7's branding, designs or assets in another project without permission.
+## 3. STRICT PROHIBITION ON SOURCE CODE MODIFICATION
 
-## 4. Permissions
-Additional permissions may be granted by the copyright holder in writing.
+**UNAUTHORISED MODIFICATION OF AU3T7 IS STRICTLY PROHIBITED.**
 
-## 5. Disclaimer
-AU3T7 is provided "AS IS", without warranties of any kind, to the extent permitted by applicable law.
+Without prior written permission from the copyright holder, nobody is authorised to:
 
-## 6. Copyright Notice
+- Modify, edit, rewrite or alter any part of the original source code.
+- Remove, replace or manipulate existing code, systems or functionality.
+- Create modified versions or unofficial editions of AU3T7.
+- Create derivative projects based on AU3T7.
+- Repackage or rebuild modified versions of the client.
+- Remove copyright notices, ownership declarations or licence information.
 
-**© 2026 AU3T7. All Rights Reserved.**
+Access to publicly available source code does not constitute permission to modify, reproduce or claim ownership of that code.
 
-AU3T7 is free to download and use under the conditions outlined in this licence. All rights not expressly granted are reserved by the copyright holder.
+## 4. UNAUTHORISED DISTRIBUTION & REPRODUCTION
 
-**AU3T7 – Independently Developed. Built for the Community.**
+The following activities are prohibited without prior written authorisation:
+
+- Redistributing original or modified copies of AU3T7.
+- Uploading the software to alternative download platforms.
+- Republishing the source code as another project.
+- Selling, sublicensing or commercially exploiting the software.
+- Claiming AU3T7 or its original development as your own work.
+- Distributing unofficial builds or modified releases.
+
+Users are encouraged to direct others to the official AU3T7 GitHub repository rather than distributing copies.
+
+## 5. COPYRIGHT ENFORCEMENT
+
+The copyright holder reserves the right to take appropriate action against unauthorised copying, modification, distribution or exploitation of AU3T7.
+
+Where legally justified, this may include:
+
+- Requesting the removal of unauthorised copies.
+- Submitting copyright infringement or DMCA takedown notices where applicable.
+- Seeking removal of unauthorised distributions from hosting platforms.
+- Pursuing available legal remedies for copyright infringement.
+
+Nothing in this section guarantees a particular legal outcome or limits rights and exceptions under applicable law.
+
+## 6. TRADEMARKS & BRANDING
+
+The AU3T7 name, project identity, original branding and associated visual assets may not be used to misrepresent ownership, authorship or official affiliation.
+
+No permission to use AU3T7 branding for an independent or competing project is granted by this licence.
+
+## 7. TERMINATION OF PERMISSION
+
+Any permissions granted under this licence may be terminated in accordance with its terms if a user materially violates the licence.
+
+Upon termination, the user must cease any activities that are no longer authorised.
+
+## 8. DISCLAIMER OF WARRANTY
+
+AU3T7 is provided on an "AS IS" and "AS AVAILABLE" basis, without warranties of any kind, to the extent permitted by applicable law.
+
+The copyright holder does not guarantee uninterrupted operation, compatibility or error-free functionality.
+
+## 9. RESERVATION OF RIGHTS
+
+All rights not expressly granted under this licence are reserved by the copyright holder.
+
+Nothing in this licence should be interpreted as granting permission to modify, reproduce, redistribute or commercially exploit AU3T7 beyond the specific permissions stated above.
+
+---
+
+# FINAL COPYRIGHT WARNING
+
+**© 2026 AU3T7. ALL RIGHTS RESERVED.**
+
+AU3T7 IS PROTECTED BY COPYRIGHT.
+
+UNAUTHORISED COPYING, MODIFICATION, REPRODUCTION, REDISTRIBUTION OR COMMERCIAL EXPLOITATION OF THIS SOFTWARE IS PROHIBITED.
+
+PUBLIC ACCESS TO THIS REPOSITORY DOES NOT MEAN THAT THE SOFTWARE IS PUBLIC DOMAIN OR THAT USERS HAVE PERMISSION TO ALTER ITS SOURCE CODE.
+
+**VIEW IT. DOWNLOAD IT. USE IT. RESPECT ITS OWNERSHIP.**
+
+All permissions beyond those expressly granted require prior written authorisation from the copyright holder.
+
+**AU3T7 – Independently Developed. All Rights Reserved.**
